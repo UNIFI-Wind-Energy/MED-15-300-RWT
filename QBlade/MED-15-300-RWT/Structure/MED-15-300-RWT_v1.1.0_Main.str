@@ -1,7 +1,7 @@
 ---------------------- file generated with WEIS QBlade API ----------------------
 
 ---------------------- QBLADE STRUCTURAL MODEL INPUT FILE ----------------------
-MED-15-300-RWT_v1.1.0
+MED-15-300-RWT_v1.1.1
 ------------------------------- CHRONO PARAMETERS -------------------------
 0.2                           GLBGEOEPS                 - Global geometry epsilon for node placement
 

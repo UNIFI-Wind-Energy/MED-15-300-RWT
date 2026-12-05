@@ -21,7 +21,7 @@ False                  Echo        - Echo the input file data (flag)
 0                      PtfmRefyt   - The yt offset of the body reference point(s) from (0,0,0) (meters) [1 to NBody] [only used when PotMod=1]
 0                      PtfmRefzt   - The zt offset of the body reference point(s) from (0,0,0) (meters) [1 to NBody] [only used when PotMod=1. If NBodyMod=2,PtfmRefzt=0.0]
 0                      PtfmRefztRot - The rotation about zt of the body reference frame(s) from xt/yt (degrees) [1 to NBody] [only used when PotMod=1]
-20296.955808791878     PtfmVol0    - Displaced volume of water when the body is in its undisplaced position (m^3) [1 to NBody] [only used when PotMod=1; USE THE SAME VALUE COMPUTED BY WAMIT AS OUTPUT IN THE .OUT FILE!]
+19840.435              PtfmVol0    - Displaced volume of water when the body is in its undisplaced position (m^3) [1 to NBody] [only used when PotMod=1; USE THE SAME VALUE COMPUTED BY WAMIT AS OUTPUT IN THE .OUT FILE!]
 0.0                    PtfmCOBxt   - The xt offset of the center of buoyancy (COB) from (0,0) (meters) [1 to NBody] [only used when PotMod=1]
 0.0                    PtfmCOByt   - The yt offset of the center of buoyancy (COB) from (0,0) (meters) [1 to NBody] [only used when PotMod=1]
 0                      NAddDOF  - Number of additional generalized DOF of each WAMIT body (-) [only used when PotMod=1]
@@ -69,38 +69,38 @@ False                  Echo        - Echo the input file data (flag)
 20                     NJoints     - Number of joints (-)   [must be exactly 0 or at least 2]
   JointID     Jointxi             Jointyi          Jointzi    JointAxID  JointOvrlp   ! [JointOvrlp= 0: do nothing at joint, 1: eliminate overlaps by calculating super member]
     (-)         (m)                 (m)              (m)         (-)      (switch)  
-     1          0.0                 0.0            -19.77         2           0     
+     1          0                                   0                            -18.8             2           0     
      2          0.0                 0.0             15.0          1           0     
-     3         64.67                0.0            -19.77         2           0     
-     4         64.67                0.0             15.0          1           0     
-     5   -32.334997266723300 -56.0058644407976     -19.77         2           0     
-     6   -32.334997266723300 -56.0058644407976      15.0          1           0     
-     7   -32.334997266723300  56.0058644407976     -19.77         2           0     
-     8   -32.334997266723300  56.0058644407976      15.0          1           0     
-     9          5.5                 0.0           14.54799        1           0     
-    10        58.4075               0.0           14.54799        1           0     
-    11   -2.7499997675425720 -4.763139855023764   14.54799        1           0     
-    12   -29.203747531407778 -50.58238019678190   14.54799        1           0     
-    13   -2.7499997675425720 4.7631398550237640   14.54799        1           0     
-    14   -29.203747531407778 50.582380196781905   14.54799        1           0     
-    15          5.5                 0.0            -16.293        1           0     
-    16        58.4075               0.0            -16.293        1           0     
-    17   -2.7499997675425720  -4.763139855023764   -16.293        1           0     
-    18   -29.203747531407778 -50.582380196781905   -16.293        1           0     
-    19   -2.7499997675425720   4.763139855023764   -16.293        1           0     
-    20   -29.203747531407778  50.582380196781905   -16.293        1           0     
+     3         65                                 0                            -18.8             2           0     
+     4         65                                 0                             15                 1           0     
+     5   -32.499997          -56.291653            -18.8             2           0     
+     6   -32.499997          -56.291653             15                 1           0     
+     7   -32.499997           56.291653             -18.8             2           0     
+     8   -32.499997           56.291653              15                 1           0     
+     9          5.5                                 0                           14.5606          1           0     
+    10        58.775                            0                           14.5606          1           0     
+    11   -2.75               -4.76314            14.5606          1           0     
+    12   -29.387498          -50.900645          14.5606          1           0     
+    13   -2.75               4.76314             14.5606          1           0     
+    14   -29.387498          50.900645           14.5606          1           0     
+    15          5.5                                 0                            -15.42           1           0     
+    16        58.775                            0                            -15.42           1           0     
+    17   -2.75                -4.76314            -15.42           1           0     
+    18   -29.387498          -50.900645          -15.42           1           0     
+    19   -2.75                 4.76314             -15.42           1           0     
+    20   -29.387498           50.900645           -15.42           1           0     
 ---------------------- CYLINDRICAL MEMBER CROSS-SECTION PROPERTIES -------------------------
 14          NPropSetsCyl   - Number of member property sets (-)
  PropSetID     PropD     PropThck  
     (-)         (m)         (m)    
      1         11.0        0.05    
      2         11.0        0.05    
-     3         12.525      0.05    
-     4         12.525      0.05    
-     5         12.525      0.05    
-     6         12.525      0.05    
-     7         12.525      0.05    
-     8         12.525      0.05    
+     3         12.45       0.05    
+     4         12.45       0.05    
+     5         12.45       0.05    
+     6         12.45       0.05    
+     7         12.45       0.05    
+     8         12.45       0.05    
      9         0.91        0.02    
     10         0.91        0.02    
     11         0.91        0.02    
@@ -120,7 +120,7 @@ MPropSetID   PropA      PropB    PropThck
 ---------------------- SIMPLE CYLINDRICAL-MEMBER HYDRODYNAMIC COEFFICIENTS (model 1) --------------
   SimplCd    SimplCdMG    SimplCa    SimplCaMG    SimplCp    SimplCpMG   SimplAxCd  SimplAxCdMG  SimplAxCa  SimplAxCaMG  SimplAxCp  SimplAxCpMG   SimplCb    SimplCbMG 
     (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)         (-)    
-    1.0         1.0         1.0         1.0         1.0         1.0         0.0         0.0         1.0         1.0         1.0         1.0         1.0         1.0    
+    0.6         0.6         1.1         1.1         1.0         1.0         0.0         0.0         1.0         1.0         1.0         1.0         1.0         1.0    
 -------- SIMPLE RECTANGULAR-MEMBER HYDRODYNAMIC COEFFICIENTS (model 1) ---------
   SimplCdA    SimplCdAMG    SimplCdB    SimplCdBMG    SimplCaA    SimplCaAMG    SimplCaB    SimplCaBMG    SimplCp    SimplCpMG   SimplAxCd  SimplAxCdMG   SimplAxCa  SimplAxCaMG  SimplAxCp   SimplAxCpMG  SimplCb  SimplCbMG
     (-)         (-)           (-)         (-)           (-)         (-)           (-)         (-)           (-)         (-)         (-)         (-)          (-)         (-)         (-)         (-)          (-)       (-)

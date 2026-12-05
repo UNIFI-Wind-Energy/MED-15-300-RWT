@@ -1,5 +1,5 @@
 ------- OpenFAST INPUT FILE -------------------------------------------
-Generated              with        - OpenFAST_IO
+MED-15-300-RWT_v1.1.1
 ---------------------- SIMULATION CONTROL --------------------------------------
 False                  Echo        - Echo input data to <RootName>.ech (flag)
 "FATAL"                AbortLevel  - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}

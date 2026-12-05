@@ -22,11 +22,11 @@ The MED-15-300-RWT is a low-specific-power reference wind turbine developed for 
 | Drivetrain | Direct drive |
 | Platform concept | 4-column semi-submersible |
 | Mooring concept | 3-line catenary |
-| Blade mass | 92.675 t |
-| RNA mass | 1232.945 t |
+| Blade mass | 90.2 t |
+| RNA mass | 1181.98 t |
 | Generator mass | 372.664 t |
-| Tower mass | 2661.301 t |
-| Semi-submersible structural mass | 5864.110 t |
+| Tower mass | 2509 t |
+| Semi-submersible structural mass | 5415.30 t |
 
 
 ## What to Cite 
