@@ -1,7 +1,7 @@
 ---------------------- file generated with WEIS QBlade API ----------------------
 
 ---------------------- QBLADE STRUCTURAL MODEL INPUT FILE ----------------------
-MED-15-300-RWT_v1.1.1
+MED-15-300-RWT_v1.1.2
 ------------------------------- CHRONO PARAMETERS -------------------------
 0.2                           GLBGEOEPS                 - Global geometry epsilon for node placement
 
@@ -13,22 +13,22 @@ MED-15-300-RWT_v1.1.1
 
 ------------------------------- MASS AND INERTIA --------------------------
 41019.13932                   YAWBRMASS                 - Yaw Bearing Mass (kg) (HAWT only)
-800377.86506                  NACMASS                   - Nacelle Mass (kg) (HAWT only)
--4.53487                      NACCMX                    - Downwind distance from the tower-top to the nacelle CM (m) (HAWT only)
--0.13539                      NACCMY                    - Lateral  distance from the tower-top to the nacelle CM (m) (HAWT only)
-3.92934                       NACCMZ                    - Vertical distance from the tower-top to the nacelle CM (m) (HAWT only)
-51578557.58522                NACYINER                  - Nacelle Yaw Inertia (kg*m^2) (HAWT only)
-110908.84527                  HUBMASS                   - Hub Mass (kg)
-1562489.42179                 HUBINER                   - Hub Inertia (kg*m^2)
+821984.22159                  NACMASS                   - Nacelle Mass (kg) (HAWT only)
+-4.58607                      NACCMX                    - Downwind distance from the tower-top to the nacelle CM (m) (HAWT only)
+-0.13183                      NACCMY                    - Lateral  distance from the tower-top to the nacelle CM (m) (HAWT only)
+3.95424                       NACCMZ                    - Vertical distance from the tower-top to the nacelle CM (m) (HAWT only)
+52690053.43153                NACYINER                  - Nacelle Yaw Inertia (kg*m^2) (HAWT only)
+112349.28025                  HUBMASS                   - Hub Mass (kg)
+1568417.51639                 HUBINER                   - Hub Inertia (kg*m^2)
 
 ------------------------------- DRIVETRAIN MODEL --------------------------
 1.0                           GBRATIO                   - gearbox ratio (N)
 1.0                           GBOXEFF                   - gearbox efficiency (0-1)
-0.951                         GENEFF                    - generator efficiency  (0-1)
+0.9530                         GENEFF                    - generator efficiency  (0-1)
 False                         DRTRDOF                   - Model drivetrain dynamics (true / false)
-2250632.02435                 GENINER                   - Generator side (HSS) Inertia (kg*m^2)
-21072919134.37577             DTTORSPR                  - Drivetrain torsional stiffness (N*m/rad)
-41783762.64117                DTTORDMP                  - Drivetrain torsional damping (N*m*s/rad)
+2352913.71500                 GENINER                   - Generator side (HSS) Inertia (kg*m^2)
+21137085604.05817             DTTORSPR                  - Drivetrain torsional stiffness (N*m/rad)
+41847308.97778                DTTORDMP                  - Drivetrain torsional damping (N*m*s/rad)
 
 ------------------------------- BRAKE MODEL -------------------------------
 0.0                           BRKTORQUE                 - Maximum brake torque

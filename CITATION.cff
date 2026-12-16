@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this wind turbine model or repository, please cite the description paper reported in the repository README."
+title: "MED-15-300-RWT: 15 MW Reference Wind Turbine for the Mediterranean Sea"
+version: "1.1.2"
+date-released: "2026-12-16"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/UNIFI-Wind-Energy/MED-15-300-RWT"
+abstract: >-
+  Open-source 15 MW, 300 m rotor diameter reference wind turbine (MED-15-300-RWT)
+  designed for floating offshore wind applications in the Mediterranean Sea.
+authors:
+  - family-names: "Papi"
+    given-names: "Francesco"
+    affiliation: "Università degli Studi di Firenze"
+    orcid: "https://orcid.org/0000-0002-5723-7805"
+  - family-names: "Giuliani"
+    given-names: "Irene"
+    affiliation: "Università degli Studi di Firenze"
+    orcid: "https://orcid.org/0009-0006-1364-9636"
+  - family-names: "Bianchini"
+    given-names: "Alessandro"
+    affiliation: "Università degli Studi di Firenze"
+    orcid: "https://orcid.org/0000-0002-8042-5863"
+  - family-names: "Cipriani"
+    given-names: "Gianluca"
+    affiliation: "Università degli Studi di Firenze"
+    orcid: "https://orcid.org/0009-0004-3152-551X"

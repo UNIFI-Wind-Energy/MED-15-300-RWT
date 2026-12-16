@@ -5,7 +5,7 @@ Time : 14:09:08
 Date : 16.09.2026
 
 ----------------------------------------Object Name-----------------------------------------------------------------
-MED-15-300-RWT v1.1.0                              OBJECTNAME         - the name of the turbine object
+MED-15-300-RWT v1.1.2                              OBJECTNAME         - the name of the turbine object
 
 ----------------------------------------Rotor Definition------------------------------------------------------------
 Aero/MED-15-300-RWT_v1.1.0_BLADE.bld               BLADEFILE          - the path of the blade file that is used in this turbine definition

@@ -32,19 +32,19 @@ X[m] Y[m] Z[m]
 
 REF_COG_POS               - cog reference position, at which the mass matrix is evaluated
 X[m] Y[m] Z[m]
-1.0295094028303852e-06 -3.3867831342809194e-17 -12.306109856321292
+1.0356525168131076e-06 0.0 -12.27630371211719
 
 REF_HYDRO_POS             - position of the TP center of mass defined in (x,y,z) [m] from the origin (0,0,0), which is also the neutral point in case of a floating substructure
 X[m] Y[m] Z[m]
 0.0 0.0 0.0
 
 SUB_MASS                  - the floater mass matrix is defined at the REF_COG_POS
-1.59694e+07 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00
-0.00000e+00 1.59694e+07 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00
-0.00000e+00 0.00000e+00 1.59694e+07 0.00000e+00 0.00000e+00 0.00000e+00
-0.00000e+00 0.00000e+00 0.00000e+00 1.64977e+10 0.00000e+00 0.00000e+00
-0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 1.64938e+10 0.00000e+00
-0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 3.09187e+10
+1.59477e+07 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00
+0.00000e+00 1.59477e+07 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00
+0.00000e+00 0.00000e+00 1.59477e+07 0.00000e+00 0.00000e+00 0.00000e+00
+0.00000e+00 0.00000e+00 0.00000e+00 1.64896e+10 0.00000e+00 0.00000e+00
+0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 1.64848e+10 0.00000e+00
+0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 0.00000e+00 3.09102e+10
 
 SUB_HYDROADDEDMASS        - the hydrodynamic added mass is defined and applied at the REF_HYDRO_POS 
 K(0,0)[N/m] K(1,1)[N/m] K(2,2)[N/m] K(3,3)[Nm/rad] K(4,4)[Nm/rad] K(4,4)[Nm/rad]
